@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <form onsubmit="return validateForm()">
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username" required>
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required>
+    <br>
+    <input type="submit" value="Submit">
+  </form>
+
+  <script>
+    function validateForm() {
+      var username = document.getElementById('username').value;
+      var password = document.getElementById('password').value;
+
+      // Perform validation
+      if (username === "" || password === "") {
+        alert("Please fill in all fields");
+        return false; // Prevent form submission
+      }
+
+      alert("Form submitted! Username is: " + username + ", Password is: " + password);
+      return true; // Allow form submission
+    }
+  </script>
+</body>
+</html>

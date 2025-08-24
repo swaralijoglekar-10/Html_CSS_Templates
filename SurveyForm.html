@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Survey Form</title>
+</head>
+<body>
+    <h1>Survey Form</h1>
+    <p><b>Who are you?</b></p>
+    <form>
+        <label for="name">*Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter Your Name"><br><br>
+
+        <label for="email">*Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter Your Email"><br><br>
+
+        <label for="age">*Age:</label>
+        <input type="text" id="age" name="age" placeholder="Enter Your Age"><br><br>
+
+        <label for="gender">*Gender:</label>
+        <select id="gender" name="gender">
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+        </select>
+        <br><br>
+
+        <label>Programming<br>Approach:</label>
+        <input type="radio" id="frontend" name="approach" value="Front-End">
+        <label for="frontend">Front-End</label>
+        <input type="radio" id="backend" name="approach" value="Back-End">
+        <label for="backend">Back-End</label>
+        <input type="radio" id="fullstack" name="approach" value="Full-Stack">
+        <label for="fullstack">Full-Stack</label>
+        <br><br>
+
+        <label>Your Favorite<br>Programming<br>Languages:</label>
+        <input type="checkbox" id="cpp" name="language" value="C/C++">
+        <label for="cpp">C/C++</label>
+        <input type="checkbox" id="pascal" name="language" value="Pascal/Delphi">
+        <label for="pascal">Pascal/Delphi</label>
+        <input type="checkbox" id="java" name="language" value="Java">
+        <label for="java">Java</label>
+        <input type="checkbox" id="js" name="language" value="JavaScript">
+        <label for="js">JavaScript</label>
+        <input type="checkbox" id="python" name="language" value="Python">
+        <label for="python">Python</label>
+        <br><br>
+
+        <label for="summary">Summary:</label>
+        <br>
+        <textarea id="summary" name="summary"></textarea>
+        <br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>

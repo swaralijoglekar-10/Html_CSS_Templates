@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.container {
+  display: grid;
+  /* First column fixed 150px, second column 2 parts, third 1 part, fourth 3 parts, fifth fixed 100px */
+    grid-template-columns: 150px 2fr 1fr 3fr 100px;
+    grid-template-rows: repeat(3, 100px); /* 3 equal rows */
+    gap: 10px;
+    background-color: #f0f0f0;
+    padding: 10px;
+}
+ 
+.item {
+  background-color: lightseagreen;
+  color: white;
+  border: 1px solid #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+ 
+<div class="container">
+  <div class="item">1</div>
+  <div class="item">2</div>
+  <div class="item">3</div>
+  <div class="item">4</div>
+  <div class="item">5</div>
+  <div class="item">6</div>
+  <div class="item">7</div>
+  <div class="item">8</div>
+  <div class="item">9</div>
+  <div class="item">10</div>
+  <div class="item">11</div>
+  <div class="item">12</div>
+  <div class="item">13</div>
+  <div class="item">14</div>
+  <div class="item">15</div>
+</div>
+ 
+</body>
+</html>
+ 
+ 
